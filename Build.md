@@ -1,4 +1,3 @@
-http://github.com.exmatex/tabasco.git
 * Clone Tabasco
 ```
 git clone --recursive git@github.com:exmatex/tabasco.git
