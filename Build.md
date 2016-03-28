@@ -26,7 +26,7 @@ Due to the number of dependencies in libCM, it is suggested that you use -j to p
 
  
   * `++local` to run local only
- * `++p 16` to run on 16 cores
+  * `++p 16` to run on 16 cores
   * You can set use adaptive sampling, 0 = off, 1 = on
   * You can change the stopTime.
 
